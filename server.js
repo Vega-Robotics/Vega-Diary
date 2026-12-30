@@ -17,6 +17,9 @@ const FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/style.css": ["style.css", "text/css; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
+  "/images/anjali.jpg": ["images/anjali.jpg", "image/jpeg"],
+  "/images/saurabh.jpg": ["images/saurabh.jpg", "image/jpeg"],
+  "/images/suraj.jpg": ["images/suraj.jpg", "image/jpeg"],
 };
 
 let notes, audios;
@@ -145,7 +148,13 @@ async function handle(req, res) {
 
   if (req.method === "GET" && FILES[pathname]) {
     const [file, type] = FILES[pathname];
-    const content = await fs.readFile(path.join(__dirname, "public", file));
+    let content;
+    try {
+      content = await fs.readFile(path.join(__dirname, "public", file));
+    } catch (err) {
+      if (err.code === "ENOENT") throw new HttpError(404, "File not found.");
+      throw err;
+    }
     res.writeHead(200, { "Content-Type": type });
     return res.end(content);
   }
