@@ -19,7 +19,7 @@ const FILES = {
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
   "/images/anjali.jpg": ["images/anjali.jpg", "image/jpeg"],
   "/images/saurabh.jpg": ["images/saurabh.jpg", "image/jpeg"],
-  "/images/suraj.jpg": ["images/suraj.jpg", "image/jpeg"],
+  "/images/suraj.jpeg": ["images/suraj.jpg", "image/jpeg"],
 };
 
 let notes, audios;
