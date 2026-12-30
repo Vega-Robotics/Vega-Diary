@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vega Robotics · Our Diary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="brand">Vega Robotics</p>
+    <h1>Our little diary</h1>
+    <p class="sub">One note at a time.</p>
+    <div class="people" role="group" aria-label="Who is writing?">
+      <button type="button" class="person" data-name="Anjali"><img src="images/anjali.jpg" alt="">Anjali</button>
+      <button type="button" class="person" data-name="Saurabh"><img src="images/saurabh.jpg" alt="">Saurabh</button>
+      <button type="button" class="person" data-name="Suraj"><img src="images/suraj.jpg" alt="">Suraj</button>
+    </div>
+  </header>
+
+  <main>
+    <form id="form" class="card">
+      <h2 id="formTitle">Pick your name above to start</h2>
+      <input type="date" id="date" aria-label="Date" required>
+      <textarea id="note" rows="8" maxlength="5000" aria-label="Today's note" placeholder="Today's note, or something good…"></textarea>
+      <input type="text" id="tag" maxlength="30" aria-label="Special tag" placeholder="✨ Special tag (e.g. Something good)">
+
+      <div class="voice">
+        <button type="button" id="record" class="btn ghost">🎙️ Record voice note</button>
+        <span id="timer" aria-live="polite"></span>
+        <audio id="preview" controls hidden></audio>
+        <button type="button" id="discard" class="link" hidden>Record again</button>
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="btn" id="save">Save note</button>
+        <button type="button" class="link" id="cancel" hidden>Cancel edit</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section>
+      <div class="toolbar">
+        <h2>Our memories</h2>
+        <select id="filterName" aria-label="Filter by person">
+          <option value="">Everyone</option>
+          <option>Anjali</option>
+          <option>Saurabh</option>
+          <option>Suraj</option>
+        </select>
+        <input type="date" id="filterDate" aria-label="Filter by date">
+        <button type="button" class="link" id="clear">Show all</button>
+      </div>
+      <div id="list">Loading…</div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "vega-diary",
+  "version": "1.0.0",
+  "description": "Daily diary for the three founders of Vega Robotics",
+  "main": "server.js",
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" },
+  "engines": { "node": ">=22.9" },
+  "dependencies": { "mongodb": "^6.10.0" }
+}
