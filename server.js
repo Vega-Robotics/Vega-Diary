@@ -17,9 +17,9 @@ const FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/style.css": ["style.css", "text/css; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
-  "/images/anjali.jpg": ["images/anjali.jpg", "image/jpeg"],
-  "/images/saurabh.jpg": ["images/saurabh.jpg", "image/jpeg"],
-  "/images/suraj.jpeg": ["images/suraj.jpg", "image/jpeg"],
+  "/images/anjali.jpeg": ["images/anjali.jpeg", "image/jpeg"],
+  "/images/saurabh.jpeg": ["images/saurabh.jpeg", "image/jpeg"],
+  "/images/suraj.jpeg": ["images/suraj.jpeg", "image/jpeg"],
 };
 
 let notes, audios;
